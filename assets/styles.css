@@ -1,0 +1,22 @@
+.block-container {
+    padding-top: 1.25rem;
+    padding-bottom: 2rem;
+}
+
+.metric-card {
+    background: linear-gradient(180deg, #ffffff 0%, #f8fbff 100%);
+    border: 1px solid #e5edf7;
+    border-radius: 18px;
+    padding: 1rem;
+    box-shadow: 0 6px 20px rgba(17, 24, 39, 0.05);
+}
+
+.section-title {
+    margin-top: 0.5rem;
+    margin-bottom: 0.75rem;
+}
+
+.small-note {
+    color: #6b7280;
+    font-size: 0.92rem;
+}
